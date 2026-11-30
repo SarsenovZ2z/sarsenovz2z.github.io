@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Нурдаулет Сарсенов — full-stack разработчик, Anygroup</title>
-  <meta name="description" content="Нурдаулет Сарсенов — full-stack разработчик из Алматы, в разработке с 2018 года, IT-студия Anygroup. Статьи о сайтах, приложениях, интеграциях и продвижении.">
+  <meta name="description" content="Нурдаулет Сарсенов — full-stack разработчик из Алматы, в разработке с 2018 года, IT-студия Anygroup: сайты, мобильные приложения, интеграции и внедрение ИИ.">
   <link rel="canonical" href="https://sarsenovz2z.github.io/">
   <meta name="google-site-verification" content="7G8ipIIwpLRLyCx00BPRMWnELUr930ZrrY4nB06geU4">
   <meta name="theme-color" content="#121217">
@@ -214,10 +214,9 @@
     .tags .s2 { right: 3%; top: 300px; width: 36px; rotate: -10deg; }
     .wall-in { position: relative; z-index: 2; max-width: 928px; margin: 0 auto; }
 
-    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
     .stat { --c: var(--pink); padding: 22px; border: 3px solid var(--c); border-radius: 20px; background: rgba(10, 10, 14, .72); box-shadow: 0 0 18px -2px var(--c), inset 0 0 18px -6px var(--c); }
     .stat:nth-child(2) { --c: var(--lime); }
-    .stat:nth-child(3) { --c: var(--cyan); }
     .stat b { display: block; font-family: var(--display); font-size: clamp(2.5rem, 8vw, 4rem); font-weight: 900; line-height: 1; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; color: var(--c); text-shadow: 0 0 14px var(--c); }
     .stat span { display: block; margin-top: 10px; color: rgba(255, 255, 255, .72); font-size: .75rem; }
     @media (max-width: 560px) { .stats { grid-template-columns: 1fr; } }
@@ -270,31 +269,6 @@
     h2 small { font-family: var(--mono); font-size: .75rem; font-weight: 700; color: var(--muted); letter-spacing: .04em; }
     #s-services { --c: var(--pink); }
     #s-about { --c: var(--cyan); }
-
-    .articles { list-style: none; margin-top: 28px; border-top: 3px solid var(--fg); counter-reset: n; }
-    .articles li { --c: var(--pink); border-bottom: 2px solid var(--line); counter-increment: n; }
-    .articles li:last-child { border-bottom: 3px solid var(--fg); }
-    .articles li:nth-child(4n+2) { --c: var(--lime); }
-    .articles li:nth-child(4n+3) { --c: var(--cyan); }
-    .articles li:nth-child(4n+4) { --c: var(--violet); }
-    .articles a {
-      display: grid; grid-template-columns: 3rem 1fr auto 44px; gap: 8px 16px; align-items: center;
-      padding: 18px 8px; text-decoration: none;
-      background: linear-gradient(var(--c), var(--c)) bottom / 100% 0 no-repeat;
-      transition: background-size .5s var(--ease);
-    }
-    .articles a::before { content: counter(n, decimal-leading-zero); font-family: var(--mono); font-weight: 700; font-size: .875rem; color: rgba(255, 255, 255, .5); }
-    .articles a::after {
-      content: "↗"; display: grid; place-items: center; width: 44px; height: 44px; border: 3px solid var(--fg); border-radius: 50%;
-      background: transparent; font-family: var(--mono); font-weight: 700; transition: rotate .3s var(--ease), background .2s, color .2s;
-    }
-    .articles a:hover, .articles a:focus-visible { background-size: 100% 100%; color: #000; }
-    .articles a:hover::before, .articles a:focus-visible::before { color: #000; }
-    .articles a:hover::after, .articles a:focus-visible::after { background: #000; border-color: #000; color: #fff; rotate: 45deg; }
-    .articles .t { font-weight: 700; font-size: 1.0625rem; line-height: 1.35; transition: transform .5s var(--ease); }
-    .articles a:hover .t { transform: translateX(8px); }
-    .articles time { font-family: var(--mono); color: var(--muted); font-size: .75rem; white-space: nowrap; }
-    .articles a:hover time { color: #000; }
 
     .services { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 28px; }
     .services li { --c: var(--pink); }
@@ -372,10 +346,6 @@
       .hero > .splat { opacity: .45; }
       .hero > .splat[data-c="lime"] { width: 180px !important; height: 180px !important; right: -70px !important; top: 60px !important; }
       .cards { grid-template-columns: 1fr; }
-      .articles a { grid-template-columns: 2.25rem 1fr 40px; padding: 16px 4px; }
-      .articles .t { grid-column: 2; font-size: 1rem; }
-      .articles time { grid-column: 2; grid-row: 2; }
-      .articles a::after { grid-column: 3; grid-row: 1 / span 2; width: 40px; height: 40px; }
       .tape li { font-size: 1rem; padding: 10px 16px; }
       .paintbar { left: 12px; right: 12px; bottom: 12px; justify-content: center; }
       footer { padding-bottom: 64px; }
@@ -460,53 +430,13 @@
         <div class="stats reveal">
           <div class="stat"><b data-count="8">8+</b><span class="mono">лет в разработке</span></div>
           <div class="stat"><b data-count="100">100+</b><span class="mono">проектов</span></div>
-          <div class="stat"><b data-count="30" data-articles>30</b><span class="mono" data-articles-label>статей</span></div>
         </div>
         <p class="hint mono">Вся страница — стена: берите баллончик внизу и рисуйте где угодно</p>
       </div>
     </div>
 
-    <section class="reveal" aria-labelledby="articles">
-      <div class="kicker"><b class="mono">01</b><i aria-hidden="true">read me</i></div>
-      <h2 id="articles"><span class="sp">Статьи</span> <small>на anygroup.kz</small></h2>
-      <ul class="articles">
-        <!-- articles:start -->
-        <li><a href="https://anygroup.kz/publications/hosting-dlya-sajta-kz-i-blokirovka-domena"><span class="t">Домен .kz отключили: почему сайт должен быть на сервере в Казахстане и как вернуть его за день</span><time datetime="2026-11-27">27 ноября 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/programma-dlya-ucheta-tovara"><span class="t">Программа для учёта товара: Excel, готовый сервис, 1С или своя система</span><time datetime="2026-11-27">27 ноября 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/sajt-urovnya-awwwards"><span class="t">Сайт уровня Awwwards: что оценивает конкурс и как делают такие сайты</span><time datetime="2026-11-26">26 ноября 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/analitika-zayavok-yandeks-metrika-i-ga4"><span class="t">Откуда приходят заявки: как настроить Яндекс Метрику и GA4, чтобы видеть окупаемость рекламы</span><time datetime="2026-11-25">25 ноября 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/pochemu-sajt-ne-indeksiruetsya"><span class="t">Почему сайт не индексируется в Google и Яндексе и как это проверить</span><time datetime="2026-11-23">23 ноября 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/integraciya-iiko-s-sajtom-i-dostavkoj"><span class="t">Как подключить iiko или r_keeper к сайту и доставке: меню, заказы и стоп-лист без ручной работы</span><time datetime="2026-11-23">23 ноября 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/kak-popast-v-otvety-chatgpt-i-nejropoisk"><span class="t">Клиенты спрашивают ChatGPT, где купить. Как сделать, чтобы он советовал вашу компанию</span><time datetime="2026-11-18">18 ноября 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/chto-takoe-geo"><span class="t">Что такое GEO и как компании попадают в ответы нейросетей</span><time datetime="2026-11-18">18 ноября 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/kak-otkryt-internet-magazin-v-kazahstane"><span class="t">Как открыть интернет-магазин в Казахстане: ИП, касса, оплата, доставка и сколько это стоит</span><time datetime="2026-11-17">17 ноября 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/vaibkoding-i-ii-v-razrabotke"><span class="t">Вайбкодинг и ИИ в разработке: где он помогает, а где опасен</span><time datetime="2026-11-12">12 ноября 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/seo-prodvizhenie-sajta"><span class="t">SEO продвижение сайта: что входит в работу, сколько стоит и когда ждать результат</span><time datetime="2026-10-29">29 октября 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/kak-vnedrit-ii-v-biznes"><span class="t">Как внедрить ИИ в бизнес: задачи, где он уже окупается, и где пока нет</span><time datetime="2026-10-08">8 октября 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/sajt-est-zayavok-net"><span class="t">Сайт есть, заявок нет: 10 причин и как проверить каждую за вечер</span><time datetime="2026-09-17">17 сентября 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/ii-assistent-po-baze-znanij"><span class="t">ИИ-ассистент по базе знаний компании: как он работает и что для него подготовить</span><time datetime="2026-08-27">27 августа 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/redizajn-saita-bez-poteri-pozicij"><span class="t">Редизайн сайта: когда он действительно нужен и как не потерять позиции в поиске</span><time datetime="2026-08-06">6 августа 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/integraciya-sajta-s-kaspi"><span class="t">Сайт и Kaspi: как связать интернет-магазин, Kaspi Магазин и оплату</span><time datetime="2026-07-16">16 июля 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/kak-vybrat-tip-saita"><span class="t">Какой сайт нужен бизнесу: лендинг, визитка, корпоративный сайт или магазин</span><time datetime="2026-07-03">3 июля 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/lokalnoe-seo-2gis-yandeks-google"><span class="t">Как попасть в 2ГИС, Яндекс Карты и Google Maps: локальное SEO в Казахстане</span><time datetime="2026-06-25">25 июня 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/whatsapp-business-api"><span class="t">WhatsApp Business API: чем отличается от обычного WhatsApp и когда он нужен</span><time datetime="2026-06-11">11 июня 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/cifrovizaciya-malogo-biznesa"><span class="t">Цифровизация малого бизнеса: с чего начать и в каком порядке</span><time datetime="2026-05-28">28 мая 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/integraciya-sajta-s-1s"><span class="t">Интеграция сайта и CRM с 1С: как настроить обмен данными и не утонуть в ошибках</span><time datetime="2026-05-14">14 мая 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/lending-ili-mnogostranichnyj-sajt-dlya-reklamy"><span class="t">Лендинг или многостраничный сайт для рекламы: что лучше приводит заявки</span><time datetime="2026-04-23">23 апреля 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/prototip-sajta"><span class="t">Что такое прототип сайта и почему с него стоит начинать</span><time datetime="2026-04-09">9 апреля 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/tehnicheskoe-zadanie-na-sajt"><span class="t">Как написать техническое задание на сайт или приложение, если вы не программист</span><time datetime="2026-03-27">27 марта 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/tilda-wordpress-ili-razrabotka"><span class="t">Tilda, WordPress или своя разработка: что выбрать для сайта компании</span><time datetime="2026-03-12">12 марта 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/kak-uskorit-sait"><span class="t">Медленный сайт теряет клиентов: как проверить скорость и что с ней делать</span><time datetime="2026-03-04">4 марта 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/skolko-stoit-mobilnoe-prilozhenie"><span class="t">Сколько стоит мобильное приложение и как не переплатить</span><time datetime="2026-02-19">19 февраля 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/crm-dlya-malogo-biznesa"><span class="t">CRM для малого бизнеса: зачем нужна и как внедрить без хаоса</span><time datetime="2026-02-10">10 февраля 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/chat-bot-dlya-biznesa"><span class="t">Чат-бот для бизнеса в WhatsApp и Telegram: что умеет и как внедрить</span><time datetime="2026-01-29">29 января 2026</time></a></li>
-        <li><a href="https://anygroup.kz/publications/skolko-stoit-sajt"><span class="t">Сколько стоит сайт и как сравнивать предложения студий</span><time datetime="2026-01-20">20 января 2026</time></a></li>
-        <!-- articles:end -->
-      </ul>
-    </section>
-
     <section class="reveal" id="s-services" aria-labelledby="services">
-      <div class="kicker"><b class="mono">02</b><i aria-hidden="true">hire me</i></div>
+      <div class="kicker"><b class="mono">01</b><i aria-hidden="true">hire me</i></div>
       <h2 id="services"><span class="sp">Чем могу помочь</span></h2>
       <ul class="services">
         <li><a href="https://anygroup.kz/uslugi/razrabotka-saitov"><span class="n mono">01</span><span class="h">Разработка сайтов</span><span class="d">Лендинги, корпоративные сайты, интернет-магазины и веб-сервисы.</span></a></li>
@@ -519,7 +449,7 @@
     </section>
 
     <section class="reveal" id="s-about" aria-labelledby="about">
-      <div class="kicker"><b class="mono">03</b><i aria-hidden="true">about</i></div>
+      <div class="kicker"><b class="mono">02</b><i aria-hidden="true">about</i></div>
       <h2 id="about"><span class="sp">Обо мне</span></h2>
       <div class="cards">
         <div class="card dark tilt">
