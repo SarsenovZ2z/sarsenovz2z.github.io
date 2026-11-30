@@ -105,8 +105,7 @@
 
     /* Hero */
     .hero { position: relative; display: grid; gap: 26px; }
-    .hero > * { position: relative; z-index: 1; }
-    .hero > .splat { position: absolute; z-index: 0; }
+    .who .avatar, .pill, .hero h1, .role, .lead, .links { position: relative; z-index: 1; }
     .topline { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
     .who { display: flex; gap: 18px; align-items: center; }
     .avatar-wrap { position: relative; flex: none; width: 84px; height: 84px; }
@@ -177,7 +176,7 @@
 
     /* Marquee tapes */
     /* The tilt lifts the tape edge by about 2.3% of the screen width, so the padding grows with it */
-    .tapes { position: relative; width: 100vw; margin: 56px 0 0 calc(50% - 50vw); padding: calc(2.4vw + 12px) 0; overflow: hidden; }
+    .tapes { position: relative; z-index: 1; width: 100vw; margin: 56px 0 0 calc(50% - 50vw); padding: calc(2.4vw + 12px) 0; overflow: hidden; }
     .tape { display: flex; overflow: hidden; border-block: 3px solid var(--ink); }
     .tape.lime { background: var(--lime); rotate: -2.5deg; scale: 1.06; }
     .tape.pink { background: var(--pink); rotate: 1.8deg; scale: 1.06; margin-top: -8px; position: relative; z-index: 1; }
@@ -190,7 +189,7 @@
 
     /* Graffiti wall */
     .wall {
-      position: relative; isolation: isolate; overflow: hidden;
+      position: relative; overflow: hidden;
       width: 100vw; margin: 24px 0 0 calc(50% - 50vw); padding: 300px 16px 32px;
       color: #fff;
     }
@@ -200,7 +199,7 @@
         radial-gradient(40% 35% at 20% 35%, rgba(255, 46, 136, .2), transparent),
         radial-gradient(35% 35% at 82% 35%, rgba(0, 229, 255, .14), transparent);
     }
-    .tags { position: absolute; inset: 0; z-index: 0; pointer-events: none; user-select: none; }
+    .tags { position: absolute; inset: 0; z-index: -1; pointer-events: none; user-select: none; }
     .tags > * { position: absolute; line-height: 1; white-space: nowrap; }
     .tags .t1 { left: 4%; top: 46px; font-family: var(--wet); font-size: clamp(3rem, 12vw, 8.5rem); rotate: -5deg; }
     .tags .t2 { --c: var(--cyan); right: 6%; top: 28px; font-family: var(--tag); font-size: clamp(3rem, 10vw, 7rem); rotate: 9deg; }
@@ -225,7 +224,11 @@
 
     /* Spray paint over the whole page: the canvas lies under the content, the can floats in the corner */
     .paint { position: absolute; top: 0; left: 0; z-index: 0; pointer-events: none; }
-    main, footer { position: relative; z-index: 1; }
+    /* Layers: wall glow and graffiti (z -1) < paint (z 0) < content (z 1), so the can paints over the graffiti, not the text */
+    main, footer { position: relative; }
+    .splat, .crown, .tag-hero, .sign { z-index: -1; }
+    .tag-hero, .sign { position: relative; }
+    section, .foot, .fine { position: relative; z-index: 1; }
     html.armed, html.armed body { touch-action: none; }
     html.spraying body { -webkit-user-select: none; user-select: none; }
     .paintbar {
@@ -326,8 +329,9 @@
     .card.pinkc .scrawl { color: #000; opacity: .16; }
 
     /* Footer: dark wall with a neon signature */
-    footer { position: relative; overflow: hidden; margin-top: 96px; background: rgba(0, 0, 0, .45); color: #fff; border-top: 3px solid var(--line); }
-    .foot-in { position: relative; z-index: 1; max-width: 960px; margin: 0 auto; padding: 40px 16px 32px; }
+    footer { overflow: hidden; margin-top: 96px; color: #fff; border-top: 3px solid var(--line); }
+    footer::before { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(0, 0, 0, .45); }
+    .foot-in { max-width: 960px; margin: 0 auto; padding: 40px 16px 32px; }
     .sign { display: block; font-family: var(--tag); font-size: clamp(4.5rem, 20vw, 11rem); line-height: .9; rotate: -4deg; margin: 0 0 18px -4px; }
     .foot { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: .75rem; }
     .foot a { text-decoration: none; color: rgba(255, 255, 255, .7); transition: color .15s; }
