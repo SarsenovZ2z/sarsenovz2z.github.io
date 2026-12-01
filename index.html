@@ -347,6 +347,8 @@
 
     @media (max-width: 640px) {
       main { padding-top: 48px; }
+      /* The splats bleed past the screen edge; mobile browsers ignore overflow on body, so the hero clips them itself */
+      .hero { overflow-x: clip; margin-inline: -16px; padding-inline: 16px; }
       .hero > .splat { opacity: .45; }
       .hero > .splat[data-c="lime"] { width: 180px !important; height: 180px !important; right: -70px !important; top: 60px !important; }
       .cards { grid-template-columns: 1fr; }
